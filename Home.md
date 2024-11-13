@@ -5,13 +5,13 @@ How to run example project .
 
 Implementation steps analysis
 
-1、Basic Anim
+# 1、Basic Anim
 
-Create AnimBlueprint:ABP_CharacterBase
+## 1.1 Create AnimBlueprint:ABP_CharacterBase
 
 ![Image](https://github.com/user-attachments/assets/4c78f9b1-8f70-4360-9f10-527b9d6abcde)
 
-Use thread-safe functions to get properties
+## 1.2 Use thread-safe functions to get properties
 
 ![Image](https://github.com/user-attachments/assets/a27c1536-25eb-49e8-a621-d1d932f22b34)
 
@@ -30,7 +30,7 @@ HasVelocity: Is there a current speed
 ![Image](https://github.com/user-attachments/assets/ee8690cf-47ae-4370-a022-b20b6772f4eb)
 ![Image](https://github.com/user-attachments/assets/23898621-c3e7-4676-87de-3cb641678bff)
 
-### Editing the animation state machine
+## Editing the animation state machine
 
 ![Image](https://github.com/user-attachments/assets/9e940adc-70bc-46cb-bb49-5249c6740177)
 
@@ -52,6 +52,8 @@ Cycle->Stop:
 
 ## Setting up animation
 
+### Create a new animation layer interface and add four animations
+
 ![Image](https://github.com/user-attachments/assets/7c3cc607-0116-4c22-925a-e979e34c0a91)
 ![Image](https://github.com/user-attachments/assets/d181accb-df6c-444f-8224-850c5bfc0f33)
 
@@ -64,7 +66,7 @@ Cycle->Stop:
 
 ![Image](https://github.com/user-attachments/assets/b723d65c-dd84-4108-bdeb-ff6112b99e13)
 
-Create a new animation blueprint ABP_ItemLayersBase, bind the animation sequence, and also bind the All_AnimLayerInterface interface
+## Create a new animation blueprint ABP_ItemLayersBase, bind the animation sequence, and also bind the All_AnimLayerInterface interface
 
 ![Image](https://github.com/user-attachments/assets/f53f90e5-2687-4101-aea5-5a80aab8a6ff)
 
@@ -74,7 +76,7 @@ For example, Cycle: set a looping animation
 
 ![Image](https://github.com/user-attachments/assets/ecc849b5-e152-4dbb-a6f3-005a1039ca8c)
 
-Create a sub-blueprint ABP_PistolLayers based on ABP_ItemLayersBase and assign specific animations
+## Create a sub-blueprint ABP_PistolLayers based on ABP_ItemLayersBase and assign specific animations
 
 ![Image](https://github.com/user-attachments/assets/20c84433-d257-405a-8c5b-c1e63cd8cd44)
 
@@ -82,7 +84,7 @@ Turn on root motion and force bone locking for animation
 
 ![Image](https://github.com/user-attachments/assets/209c14b9-00c0-44b0-872b-8f3db85fb3e2)
 
-### Character associated with new animation blueprint
+## Character associated with new animation blueprint
 
 ![Image](https://github.com/user-attachments/assets/afb158e6-bbfd-4403-89d4-846454e54229)
 
