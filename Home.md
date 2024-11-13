@@ -88,6 +88,10 @@ Turn on root motion and force bone locking for animation
 
 ![Image](https://github.com/user-attachments/assets/afb158e6-bbfd-4403-89d4-846454e54229)
 
+The basic animation is now work!
+
+
+
 
 
 
