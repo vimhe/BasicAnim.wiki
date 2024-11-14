@@ -1,4 +1,4 @@
-# Welcome to the BasicAnim wiki!
+# Welcome to the Basic Motion Anim wiki!
 
 # How to run example project .
 1.download github project
