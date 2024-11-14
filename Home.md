@@ -309,8 +309,6 @@ Speed ​​is opposite to acceleration & initial acceleration is opposite to cu
 
 # 5. Turn around
 
-![Image](https://github.com/user-attachments/assets/0e5fab9a-cec8-4444-a853-cf44c94d2210)
-
 In the Idle state, within a certain angle, the character model will not turn around, but the mesh will turn around in real time. If the angle exceeds this, a turning animation will be played and the model will also turn around.
 
 Add a Rotate Root Bone method to the animation graph and create an angle variable binding
@@ -374,8 +372,6 @@ Set the Idle animation as a state machine
 ![Image](https://github.com/user-attachments/assets/53324322-ce59-4350-8106-1d1092019427)
 
 The turning animation has two parts, one is the turning state and the other is the idle state.
-
-![Image](https://github.com/user-attachments/assets/9c45a642-78ed-4659-bd76-8d5d9997e041)
 
 In order to switch the turning direction at any time, set two animation states
 
