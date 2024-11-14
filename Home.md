@@ -160,8 +160,6 @@ Because it is a looping animation, modify the playback rate
 
 The animation should have different spans at different speeds.
 
-![Image](https://github.com/user-attachments/assets/c612b67a-aafd-47f2-b40e-0f1de5c7e04a)
-
 Add stride twist to Start and Cycle animations, no need to set Stop
 Set movement rate as stride parameter
 
