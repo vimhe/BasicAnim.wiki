@@ -1,6 +1,7 @@
-Welcome to the BasicAnim wiki!
+# Welcome to the BasicAnim wiki!
 
 How to run example project .
+
 
 
 Implementation steps analysis
