@@ -18,6 +18,8 @@ By assigning the Animation Blueprint to your own character model skeleton, you c
 
 Other files are some structures, interfaces, enumerations, and animation offset files used in animation blueprints.
 
+video: [youtube](https://youtu.be/6xLQM5TQgbU)
+
 # Implementation steps analysis
 
 # 1、Basic Anim
